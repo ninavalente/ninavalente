@@ -1,14 +1,16 @@
 # Nina Valente
 
-Autora de romance e suspense.
+Autora de romance e suspense. Escrevo histórias para ler à noite — daquelas que começam com um desejo, escondem um segredo e terminam com uma reviravolta.
 
-## Além do Desejo Fatal
+## O que você encontra nas minhas histórias
 
-Um dark romance de máfia e suspense — livro único.
+- Romance com tensão do primeiro ao último capítulo
+- Suspense, segredos e personagens com passado
+- Histórias para ler à noite, sem conseguir largar
 
-> Ela jurou derrubar a máfia. Ele jurou protegê-la — mesmo sendo parte dela.
+> Para quem gosta de amor, perigo e finais que ficam na cabeça.
 
-Em Nova York, a promotora Elisa Bittencourt quer fazer justiça contra a máfia — até cruzar o caminho de Gael, que vive dentro do mundo que ela quer derrubar.
+## Por aqui
 
-- 🌐 [Site do livro](https://ninavalente.github.io/alem-do-desejo-fatal/)
+- 🌐 [Meu site](https://ninavalente.github.io/alem-do-desejo-fatal/)
 - 📖 [Repositório do site](https://github.com/ninavalente/alem-do-desejo-fatal)
