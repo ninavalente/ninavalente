@@ -12,5 +12,5 @@ Autora de romance e suspense. Escrevo histórias para ler à noite — daquelas 
 
 ## Por aqui
 
-- 🌐 [Meu site](https://ninavalente.github.io/alem-do-desejo-fatal/)
+- 🌐 [Além do Desejo Fatal — site oficial](https://ninavalente.github.io/alem-do-desejo-fatal/)
 - 📖 [Repositório do site](https://github.com/ninavalente/alem-do-desejo-fatal)
